@@ -1,0 +1,92 @@
+[
+ {
+  "playlist_nr": 1,
+  "titel": "شرح الجزرية ｜ الشيخ المقرئ عبد الرشيد صوفي ｜ الدرس 1",
+  "video_id": "DtUGlD5yAiY",
+  "dauer_s": 4457,
+  "datei": "vortraege/001-1.md",
+  "rohdaten": "rohdaten/001-1.json",
+  "sammeldatei": "lesen/001-005.md"
+ },
+ {
+  "playlist_nr": 2,
+  "titel": "أحكام التجويد ｜ الشيخ المقرئ عبد الرشيد صوفي ｜  شرح الجزرية ｜  الدرس 2",
+  "video_id": "4xQk-s3DG5A",
+  "dauer_s": 2025,
+  "datei": "vortraege/002-2.md",
+  "rohdaten": "rohdaten/002-2.json",
+  "sammeldatei": "lesen/001-005.md"
+ },
+ {
+  "playlist_nr": 3,
+  "titel": "أحكام التجويد ｜ الشيخ المقرئ عبد الرشيد صوفي ｜  شرح الجزرية ｜  الدرس 3",
+  "video_id": "ZA6Igp3uCcE",
+  "dauer_s": 4573,
+  "datei": "vortraege/003-3.md",
+  "rohdaten": "rohdaten/003-3.json",
+  "sammeldatei": "lesen/001-005.md"
+ },
+ {
+  "playlist_nr": 4,
+  "titel": "أحكام التجويد ｜ الشيخ المقرئ عبد الرشيد صوفي ｜  شرح الجزرية ｜  الدرس 4",
+  "video_id": "VEpa0Lw6U4M",
+  "dauer_s": 3845,
+  "datei": "vortraege/004-4.md",
+  "rohdaten": "rohdaten/004-4.json",
+  "sammeldatei": "lesen/001-005.md"
+ },
+ {
+  "playlist_nr": 5,
+  "titel": "أحكام التجويد ｜ الشيخ المقرئ عبد الرشيد صوفي ｜  شرح الجزرية ｜  الدرس 5",
+  "video_id": "hXA6RgeKxK4",
+  "dauer_s": 4640,
+  "datei": "vortraege/005-5.md",
+  "rohdaten": "rohdaten/005-5.json",
+  "sammeldatei": "lesen/001-005.md"
+ },
+ {
+  "playlist_nr": 6,
+  "titel": "أحكام التجويد ｜ الشيخ المقرئ عبد الرشيد صوفي ｜ شرح الجزرية ｜ الدرس 6",
+  "video_id": "-RwhBzS7LEI",
+  "dauer_s": 3221,
+  "datei": "vortraege/006-6.md",
+  "rohdaten": "rohdaten/006-6.json",
+  "sammeldatei": "lesen/006-010.md"
+ },
+ {
+  "playlist_nr": 7,
+  "titel": "أحكام التجويد ｜ الشيخ المقرئ عبد الرشيد صوفي ｜  شرح الجزرية ｜  الدرس 7",
+  "video_id": "ClR8z4RTslU",
+  "dauer_s": 4211,
+  "datei": "vortraege/007-7.md",
+  "rohdaten": "rohdaten/007-7.json",
+  "sammeldatei": "lesen/006-010.md"
+ },
+ {
+  "playlist_nr": 8,
+  "titel": "أحكام التجويد ｜ الشيخ المقرئ عبد الرشيد صوفي ｜  شرح الجزرية ｜  الدرس 8",
+  "video_id": "dlRj9tVYDI0",
+  "dauer_s": 5056,
+  "datei": "vortraege/008-8.md",
+  "rohdaten": "rohdaten/008-8.json",
+  "sammeldatei": "lesen/006-010.md"
+ },
+ {
+  "playlist_nr": 9,
+  "titel": "أحكام التجويد ｜ الشيخ المقرئ عبد الرشيد صوفي ｜  شرح الجزرية ｜  الدرس 9",
+  "video_id": "0XPVSuEuq28",
+  "dauer_s": 4772,
+  "datei": "vortraege/009-9.md",
+  "rohdaten": "rohdaten/009-9.json",
+  "sammeldatei": "lesen/006-010.md"
+ },
+ {
+  "playlist_nr": 10,
+  "titel": "أحكام التجويد ｜ الشيخ المقرئ عبد الرشيد صوفي ｜  شرح الجزرية ｜  الدرس 10",
+  "video_id": "AjGWf4VYfdA",
+  "dauer_s": 4647,
+  "datei": "vortraege/010-10.md",
+  "rohdaten": "rohdaten/010-10.json",
+  "sammeldatei": "lesen/006-010.md"
+ }
+]
